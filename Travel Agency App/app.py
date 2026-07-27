@@ -14,8 +14,8 @@ app.config['SECRET_KEY'] = 'travel-agency-secret-key-123'
 app.config['MAIL_SERVER'] = 'smtp.gmail.com'
 app.config['MAIL_PORT'] = 587
 app.config['MAIL_USE_TLS'] = True
-app.config['MAIL_USERNAME'] = 'muzammilalimemon38@gmail.com' 
-app.config['MAIL_PASSWORD'] = 'jqam xgey xfwn gcad' 
+app.config['MAIL_USERNAME'] = 'muzammilali@gmail.com' 
+app.config['MAIL_PASSWORD'] = 'abcd efjk lmno' 
 app.config['MAIL_DEFAULT_SENDER'] = app.config['MAIL_USERNAME']
 
 mail = Mail(app)
